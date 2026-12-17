@@ -32,7 +32,7 @@
 - **⚡ Smart Caching:** File-based response caching (`sys_get_temp_dir()`) reduces repeated external requests and keeps page loads snappy.
 
 ---
-
+![Weather Forecast UI](screenshotsweather-ui.png.png)
 ## 🎬 Transitions & Atmospheric Animations
 
 The interface uses layered motion to make weather states feel alive while respecting `prefers-reduced-motion`:
