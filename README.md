@@ -44,7 +44,7 @@ The interface uses layered motion to make weather states feel alive while respec
 | **Weather & Hero Visuals** | Desktop pointer parallax, WebGL volumetric cloud rendering (with SVG fallback), periodic lightning flashes with cloud glow during storms/heavy showers, twinkling night stars, and a 2D `<canvas>` rain, glass-droplet, and snow layer. |
 
 ---
-
+![Weather Forecast UI](screenshotsweather-ui.png1.png)
 ## 🗂️ Project Structure
 
 ```text
